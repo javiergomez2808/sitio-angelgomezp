@@ -1051,6 +1051,63 @@ button {
   }
 }
 
+/* App de finanzas: oferta aparte con pago único */
+.app-oferta {
+  margin-top: 40px;
+  padding: 28px 24px 24px;
+  display: grid;
+  gap: 24px;
+}
+
+.app-oferta-ante {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--primario);
+  margin-bottom: 8px;
+}
+
+.app-oferta h3 {
+  font-size: 26px;
+}
+
+.app-oferta .lista-check {
+  font-size: 16px;
+}
+
+.app-oferta-compra {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  padding-top: 20px;
+  border-top: 1px solid var(--linea);
+}
+
+.app-oferta-etiqueta {
+  position: static;
+  margin-bottom: 10px;
+}
+
+.app-oferta-compra .plan-mensual {
+  margin-bottom: 18px;
+}
+
+@media (min-width: 900px) {
+  .app-oferta {
+    grid-template-columns: 1.6fr 1fr;
+    gap: 40px;
+    padding: 32px;
+  }
+
+  .app-oferta-compra {
+    padding-top: 0;
+    padding-left: 40px;
+    border-top: 0;
+    border-left: 1px solid var(--linea);
+  }
+}
+
 .comparativa {
   margin-top: 40px;
   border-top: 1px solid var(--linea);

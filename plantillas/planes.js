@@ -49,6 +49,26 @@ export function planes(c) {
           </table>
         </div>
       </details>
+      ${p.app ? tarjetaApp(p.app, s) : ''}
     </div>
   </section>`;
+}
+
+// Oferta aparte: app de finanzas local con pago único (sin mensualidad).
+function tarjetaApp(a, s) {
+  return `<article class="tarjeta app-oferta" id="${esc(a.id)}" aria-labelledby="t-${esc(a.id)}">
+        <div class="app-oferta-info">
+          <p class="app-oferta-ante">${esc(a.antetitulo)}</p>
+          <h3 id="t-${esc(a.id)}">${esc(a.nombre)}</h3>
+          <p class="plan-para">${esc(a.para)}</p>
+          <ul class="lista-check">${a.incluye.map((x) => `<li>${icono('ok')}<span>${esc(x)}</span></li>`).join('')}</ul>
+        </div>
+        <div class="app-oferta-compra">
+          <span class="plan-etiqueta app-oferta-etiqueta">${esc(a.etiqueta)}</span>
+          <p class="plan-precio"><b>${dinero(a.precio)}</b> <span class="moneda">MXN</span></p>
+          <p class="plan-mensual">${esc(a.pago)}</p>
+          <a class="boton boton-primario boton-bloque" href="${enlaceWhatsApp(s.whatsapp, a.mensajeWhatsApp)}" target="_blank" rel="noopener" data-evento="whatsapp-${esc(a.id)}">${icono('chat')}<span>${esc(a.boton)}</span></a>
+          <p class="nota">${esc(a.nota)}</p>
+        </div>
+      </article>`;
 }
