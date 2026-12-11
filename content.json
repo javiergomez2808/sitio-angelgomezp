@@ -114,8 +114,8 @@
         "id": "presencia",
         "nombre": "Presencia",
         "para": "Para que te encuentren y reserven",
-        "precio": 4500,
-        "mensual": 400,
+        "precio": 2250,
+        "mensual": 200,
         "destacado": false,
         "incluye": ["Página web con tus servicios y precios", "Reservas en línea las 24 horas", "Agenda por persona", "Recordatorios automáticos por WhatsApp"]
       },
@@ -123,8 +123,8 @@
         "id": "control",
         "nombre": "Control",
         "para": "Para ordenar clientes y números",
-        "precio": 9000,
-        "mensual": 800,
+        "precio": 4500,
+        "mensual": 400,
         "destacado": true,
         "etiqueta": "Más popular",
         "incluye": ["Todo lo de Presencia", "Ficha de cada cliente con su historial", "Tablero de finanzas", "Comisiones por profesional", "Reporte semanal a tu WhatsApp"]
@@ -133,8 +133,8 @@
         "id": "crecimiento",
         "nombre": "Crecimiento",
         "para": "Para atraer y retener más clientes",
-        "precio": 16000,
-        "mensual": 1500,
+        "precio": 8000,
+        "mensual": 750,
         "destacado": false,
         "incluye": ["Todo lo de Control", "Agradecimiento y petición de reseña", "Promociones a clientes que dejaron de venir", "Módulos especiales de tu tipo de negocio"]
       }
