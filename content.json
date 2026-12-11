@@ -139,6 +139,25 @@
         "incluye": ["Todo lo de Control", "Agradecimiento y petición de reseña", "Promociones a clientes que dejaron de venir", "Módulos especiales de tu tipo de negocio"]
       }
     ],
+    "app": {
+      "id": "app-finanzas",
+      "antetitulo": "¿Solo quieres ordenar tus números?",
+      "etiqueta": "Pago único",
+      "nombre": "App de finanzas local",
+      "para": "Lleva las cuentas de tu negocio y las tuyas desde tu iPhone.",
+      "precio": 1000,
+      "pago": "Sin mensualidad ni mantenimiento",
+      "incluye": [
+        "Registra ingresos y gastos en segundos",
+        "Se adapta a tu negocio y a tus finanzas personales: tú eliges las categorías",
+        "Separa lo del negocio de lo personal y te dice cuánto ganas de verdad",
+        "Resumen del mes y del año, flujo de caja, presupuestos y deudas",
+        "Funciona sin internet: tus datos se quedan en tu celular"
+      ],
+      "nota": "Disponible para iPhone.",
+      "boton": "Quiero la app",
+      "mensajeWhatsApp": "Hola Ángel, vi tu página y me interesa la app de finanzas para "
+    },
     "comparativa": {
       "titulo": "Compara qué incluye cada plan",
       "filas": [
