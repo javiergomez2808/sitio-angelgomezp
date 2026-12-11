@@ -144,7 +144,7 @@
       "antetitulo": "¿Solo quieres ordenar tus números?",
       "etiqueta": "Pago único",
       "nombre": "App de finanzas local",
-      "para": "Lleva las cuentas de tu negocio y las tuyas desde tu iPhone.",
+      "para": "Lleva las cuentas de tu negocio y las tuyas desde tu celular.",
       "precio": 1000,
       "pago": "Sin mensualidad ni mantenimiento",
       "incluye": [
@@ -154,7 +154,7 @@
         "Resumen del mes y del año, flujo de caja, presupuestos y deudas",
         "Funciona sin internet: tus datos se quedan en tu celular"
       ],
-      "nota": "Disponible para iPhone.",
+      "nota": "Disponible para iPhone y Android.",
       "boton": "Quiero la app",
       "mensajeWhatsApp": "Hola Ángel, vi tu página y me interesa la app de finanzas para "
     },
